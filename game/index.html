@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bannerfall Tactics — Kills Raise the Banner, Distance Breaks It</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand">
+      <div id="game-title">BANNERFALL TACTICS</div>
+      <div id="game-subtitle">Kills raise the Banner · distance breaks it</div>
+    </div>
+    <div id="mission"></div>
+    <div id="banner-meter" title="Banner level: heroes within 3 tiles of the Captain gain damage and hit per level. Heroes 5+ tiles away are Isolated."></div>
+    <div id="score-box"></div>
+  </header>
+
+  <div id="turn-ribbon"></div>
+
+  <main id="layout">
+    <section id="board-wrap">
+      <canvas id="board" width="860" height="602"></canvas>
+      <div id="overlay" hidden></div>
+    </section>
+    <aside id="side">
+      <div id="unit-card"></div>
+      <div id="forecast"></div>
+      <div id="actions"></div>
+      <div id="log"></div>
+    </aside>
+  </main>
+
+  <footer id="hintbar"></footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
